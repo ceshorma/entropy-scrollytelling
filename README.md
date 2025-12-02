@@ -1,43 +1,73 @@
-# Svelte + Vite
+# Entropy Scrollytelling
 
-This template should help get you started developing with Svelte in Vite.
+Una experiencia interactiva de scrollytelling sobre la **Teoría de la Información** de Claude Shannon, construida con Svelte y D3.js.
 
-## Recommended IDE Setup
+![Entropy Preview](https://img.shields.io/badge/Status-Production-green)
+![License](https://img.shields.io/badge/License-MIT-blue)
 
-[VS Code](https://code.visualstudio.com/) + [Svelte](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode).
+## 🌟 Características
 
-## Need an official Svelte framework?
+- **6 Visualizaciones Interactivas:**
+  - ChaosToBit: Partículas que mutan de caos a binario
+  - CoinFlip: Moneda interactiva con histograma de resultados
+  - EntropyChart: Histograma draggable para explorar entropía
+  - MutualInfo: Visualización de información mutua con trails
+  - Applications: Morphing entre Ley de Zipf y Random Walk
+  - Conclusion: Cierre minimalista
 
-Check out [SvelteKit](https://github.com/sveltejs/kit#readme), which is also powered by Vite. Deploy anywhere with its serverless-first approach and adapt to various platforms, with out of the box support for TypeScript, SCSS, and Less, and easily-added support for mdsvex, GraphQL, PostCSS, Tailwind CSS, and more.
+- **Narrativa Académica:** Texto riguroso con referencias bibliográficas
+- **Diseño Premium:** Glassmorphism, colores neón, animaciones suaves
+- **Navegación Fluida:** Progress indicator lateral
+- **Responsive:** Funciona en desktop y mobile
 
-## Technical considerations
+## 🚀 Demo en Vivo
 
-**Why use this over SvelteKit?**
+[Ver Demo](https://entropy-scrollytelling.vercel.app) _(próximamente)_
 
-- It brings its own routing solution which might not be preferable for some users.
-- It is first and foremost a framework that just happens to use Vite under the hood, not a Vite app.
+## 🛠️ Tecnologías
 
-This template contains as little as possible to get started with Vite + Svelte, while taking into account the developer experience with regards to HMR and intellisense. It demonstrates capabilities on par with the other `create-vite` templates and is a good starting point for beginners dipping their toes into a Vite + Svelte project.
+- [Svelte](https://svelte.dev/) - Framework reactivo
+- [D3.js](https://d3js.org/) - Visualizaciones de datos
+- [Vite](https://vitejs.dev/) - Build tool
+- [Scrollama](https://github.com/russellsamora/scrollama) - Scrollytelling
 
-Should you later need the extended capabilities and extensibility provided by SvelteKit, the template has been structured similarly to SvelteKit so that it is easy to migrate.
+## 📦 Instalación
 
-**Why include `.vscode/extensions.json`?**
+```bash
+# Clonar el repositorio
+git clone https://github.com/ceshorma/entropy-scrollytelling.git
 
-Other templates indirectly recommend extensions via the README, but this file allows VS Code to prompt the user to install the recommended extension upon opening the project.
+# Instalar dependencias
+cd entropy-scrollytelling
+npm install
 
-**Why enable `checkJs` in the JS template?**
+# Ejecutar en desarrollo
+npm run dev
 
-It is likely that most cases of changing variable types in runtime are likely to be accidental, rather than deliberate. This provides advanced typechecking out of the box. Should you like to take advantage of the dynamically-typed nature of JavaScript, it is trivial to change the configuration.
-
-**Why is HMR not preserving my local component state?**
-
-HMR state preservation comes with a number of gotchas! It has been disabled by default in both `svelte-hmr` and `@sveltejs/vite-plugin-svelte` due to its often surprising behavior. You can read the details [here](https://github.com/sveltejs/svelte-hmr/tree/master/packages/svelte-hmr#preservation-of-local-state).
-
-If you have state that's important to retain within a component, consider creating an external store which would not be replaced by HMR.
-
-```js
-// store.js
-// An extremely simple external store
-import { writable } from 'svelte/store'
-export default writable(0)
+# Build para producción
+npm run build
 ```
+
+## 📚 Referencias
+
+1. Shannon, C. E. (1948). *A Mathematical Theory of Communication*
+2. Zipf, G. K. (1949). *Human Behavior and the Principle of Least Effort*
+3. Fama, E. F. (1970). *Efficient Capital Markets*
+4. Cover, T. M., & Thomas, J. A. (2006). *Elements of Information Theory*
+5. Barlow, H. B. (1961). *Possible principles underlying the transformation of sensory messages*
+
+## 🎨 Inspiración
+
+Este proyecto está inspirado en los scrollytellings de [The Pudding](https://pudding.cool/).
+
+## 📄 Licencia
+
+MIT © 2024
+
+## 🤝 Contribuciones
+
+Las contribuciones son bienvenidas. Por favor, abre un issue primero para discutir los cambios que te gustaría hacer.
+
+---
+
+**Desarrollado con ❤️ usando Svelte y D3.js**
